@@ -21,6 +21,16 @@ Buka `index.html` atau `baru.html` di browser. Tidak diperlukan Node.js, package
 
 Form hanya menunjukkan pesan demo. Tidak ada backend, email yang dikirim, atau penyimpanan data. Jangan masukkan informasi pribadi sungguhan ke form latihan.
 
+## Pemeriksaan otomatis
+
+`tests/test_site.py` memeriksa struktur HTML, target anchor internal, aset lokal, field form wajib, dan memastikan tidak ada panggilan backend atau penyimpanan data. Jalankan:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+CI menjalankan pemeriksaan yang sama pada setiap push dan pull request ke `main`.
+
 ## Catatan
 
 Video memerlukan koneksi internet. Halaman menggunakan YouTube privacy-enhanced embed, tetapi ketersediaan video tetap bergantung pada penyedia eksternal.
